@@ -1,88 +1,79 @@
 <p align="center">
-  <img src="./assets/research-control-plane.svg" alt="Sunil research control plane" width="100%" />
+  <img src="./assets/research-control-plane.svg" alt="Sunil Kumar Vadlamani | AI systems and security research" width="100%" />
 </p>
+
+Senior Software Engineer at Microsoft working on sovereign cloud infrastructure, distributed automation and security. Outside work, I build open-source AI systems and study how autonomous systems can remain trustworthy as they evolve.
+
+**Current research question:** How can we make AI-driven software and research changes reproducible, attributable and subject to verifiable invariants?
 
 <p align="center">
   <a href="https://github.com/sunilteja93/llmrig"><b>LLMRig</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/BSM-Labs/browser-security-monitoring"><b>Browser Security Monitoring</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://doi.org/10.1109/ACCESS.2026.3712744"><b>IEEE Access</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
+  &nbsp;•&nbsp;
+  <a href="https://github.com/sunilteja93/agent-airlock"><b>Agent Airlock</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/BSM-Labs/browser-security-monitoring"><b>BSM</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/sunilteja93/pqdrill"><b>PQDrill</b></a>
+  &nbsp;•&nbsp;
   <a href="https://orcid.org/0009-0002-2993-7748"><b>ORCID</b></a>
 </p>
-
-## `$ ./pulse --live`
-
-<p align="center">
-  <img src="./assets/research-pulse.svg" alt="Live research pulse" width="100%" />
-</p>
-
-```text
-sunil@research-lab:~$ whoami
-
-Senior Software Engineer
-Independent AI & Security Researcher
-
-I build and study systems where models, tools, browsers,
-and real-world constraints collide.
-```
 
 ## `$ ./research --map`
 
 ```text
-LLM SYSTEMS       inference · evaluation · local models · harnesses
-AI SECURITY       prompt injection · adversarial behavior · defenses
-AGENTIC SYSTEMS   tools · traces · reliability · failure modes
-SECURE SYSTEMS    runtime monitoring · browser security · real-world edges
+AI SYSTEMS       inference · evaluation · execution infrastructure
+SELF-IMPROVEMENT reproducibility · versioning · behavioral invariants
+AI SECURITY      authority · provenance · prompt injection
+SECURE SYSTEMS   runtime enforcement · cryptographic agility
 ```
+
+Self-improvement and invariant-aware versioning are ongoing research interests, not claims of a completed or validated system.
 
 ## `$ ls ~/featured`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [LLMRig](https://github.com/sunilteja93/llmrig)
 
-### [`LLMRig`](https://github.com/sunilteja93/llmrig)
+Evidence-driven local AI infrastructure for planning, running and verifying model execution across supported runtimes. Includes hardware and model preflight, explicit execution approvals, reproducible local measurements and experimental coding-agent diagnostics.
 
-A cross-platform tool for practical local LLM setup and benchmarking.
+[PyPI](https://pypi.org/project/llmrig/) · [Releases](https://github.com/sunilteja93/llmrig/releases) · [Verified field runs](https://github.com/sunilteja93/llmrig/blob/main/docs/VERIFIED_DEMOS.md)
 
-It inspects the hardware you actually have, recommends a model configuration, helps set it up through Ollama, and benchmarks the result on your machine.
+### [Agent Airlock](https://github.com/sunilteja93/agent-airlock)
 
-```text
-signal: local-ai / inference / benchmarking
-```
+An experimental provenance and authority layer for autonomous and multi-agent systems. Separates model reasoning from deterministic authorization, with monotonic delegation, proof-carrying authorization and tamper-evident receipts.
 
-</td>
-<td width="50%" valign="top">
+The committed synthetic evaluation reports 55 passing tests, 60/60 deterministic benchmark cases, 110,620 randomized authority checks and 388 model-generated adversarial tool/delegation attempts, with no unauthorized privileged executions observed in those trials. These results apply only to the evaluated threat model and fixtures.
 
-### [`Browser Security Monitoring`](https://github.com/BSM-Labs/browser-security-monitoring)
+[Implementation and evaluation](https://github.com/sunilteja93/agent-airlock)
 
-A browser-resident framework for detecting JavaScript API abuse and prompt injection attacks in real time.
+### [Browser Security Monitoring (BSM)](https://github.com/BSM-Labs/browser-security-monitoring)
 
-The repository accompanies my 2026 IEEE Access paper and contains the browser extension and evaluation code used in the research.
+A browser-resident framework for real-time detection of JavaScript API abuse and prompt injection attacks. The repository accompanies my peer-reviewed IEEE Access publication and includes the browser extension and evaluation code.
 
-```text
-signal: browser-security / ai-security
-```
+[Paper](https://doi.org/10.1109/ACCESS.2026.3712744) · [Source](https://github.com/BSM-Labs/browser-security-monitoring)
 
-</td>
-</tr>
-</table>
+### [PQDrill](https://github.com/sunilteja93/pqdrill)
+
+An experimental local-first toolkit for cryptographic inventory, migration triage and controlled algorithm retirement drills using established OpenSSL implementations. Includes synthetic AI infrastructure workflows and reproducible post-quantum test scenarios.
+
+[PyPI](https://pypi.org/project/pqdrill/) · [Design and limitations](https://github.com/sunilteja93/pqdrill/blob/main/docs/design.md)
 
 ## `$ git log --research --oneline`
 
 **2026** · **BSM: A Browser-Resident Framework for Real-Time Detection of JavaScript API Abuse and Prompt Injection Attacks**  
-IEEE Access · [Paper](https://doi.org/10.1109/ACCESS.2026.3712744) · [Source](https://github.com/BSM-Labs/browser-security-monitoring)
+IEEE Access · [DOI](https://doi.org/10.1109/ACCESS.2026.3712744) · [Source](https://github.com/BSM-Labs/browser-security-monitoring)
 
-## `$ tail -f ./lab.log`
+## `$ cat ./research-directions`
 
-```text
-[BUILD]  LLM evaluation + testing infrastructure
-[ATTACK] adversarial inputs + prompt-injection defenses
-[TRACE]  agent/tool behavior + reliability failures
-[SHIP]   reproducible research + open-source systems
-```
+- Reproducible execution and evaluation of autonomous research systems.
+- Versioning of experiments, execution state and evidence, beyond source code alone.
+- Authority and security invariants across agent actions and iterative changes.
+- Empirical evaluation of failure modes, with explicit assumptions and limitations.
+
+## `$ ./pulse`
+
+<p align="center">
+  <img src="./assets/research-pulse.svg" alt="Research and open-source project status snapshot" width="100%" />
+</p>
 
 ## `$ cat ./operating_principles`
 
@@ -94,5 +85,5 @@ harden what matters
 ```
 
 <p align="center">
-  <sub>LLM systems · AI security · agentic systems · secure software</sub>
+  <sub>Independent research and open-source projects · AI systems · AI security · trustworthy self-improvement</sub>
 </p>
